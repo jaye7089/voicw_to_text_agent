@@ -1,0 +1,7 @@
+Ready. Select options and click Start.
+Wake mode enabled. Say 'text dot ai' to start.
+Wake mode disabled.
+Wake mode enabled. Say 'alpha' to start.
+Wake mode disabled.
+[2026-05-06 17:06:28] I
+[2026-05-06 17:06:56] Bye!
